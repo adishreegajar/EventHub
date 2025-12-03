@@ -1,0 +1,42 @@
+[
+    {
+        "title": "Tech Fest 2025",
+        "description": "Annual technology festival showcasing innovation and creativity.",
+        "fullDescription": "Join us for the biggest tech event of the year!",
+        "date": "2025-02-12T00:00:00.000Z",
+        "time": "9:00 AM - 6:00 PM",
+        "location": "Main Auditorium",
+        "category": "Fest",
+        "department": "All",
+        "totalSeats": 500,
+        "seatsLeft": 300,
+        "registrationDeadline": "2025-02-10T00:00:00.000Z",
+        "registrationOpen": true,
+        "organizers": [
+            {
+                "name": "Dr. Sarah Johnson",
+                "role": "Faculty Coordinator"
+            }
+        ],
+        "schedule": [
+            {
+                "time": "9:00 AM",
+                "activity": "Registration and Welcome"
+            },
+            {
+                "time": "10:00 AM",
+                "activity": "Keynote Speech"
+            }
+        ],
+        "rules": [
+            "Valid student ID required",
+            "Registration mandatory"
+        ],
+        "prizes": [
+            {
+                "position": "1st Prize",
+                "reward": "₹50,000"
+            }
+        ]
+    }
+]
